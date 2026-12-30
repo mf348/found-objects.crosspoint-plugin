@@ -1,0 +1,147 @@
+{
+  "themes": [
+    {
+      "name": "blueprint-home",
+      "title": "Blueprint",
+      "description": "Your book as an engineering drawing",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/blueprint-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "boarding-pass-home",
+      "title": "Boarding Pass",
+      "description": "A ticket, with the menu on tear-off coupons",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/boarding-pass-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "bookshelf-home",
+      "title": "Bookshelf",
+      "description": "Your last five books as spines on a shelf",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/bookshelf-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "broadside-home",
+      "title": "Broadside",
+      "description": "A black poster with a large cover and large type",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/broadside-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "card-catalog-home",
+      "title": "Card Catalog",
+      "description": "Your book on a library card, the menu as drawers",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/card-catalog-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "contact-sheet-home",
+      "title": "Contact Sheet",
+      "description": "Recent covers as frames on 35mm film",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/contact-sheet-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "front-page-home",
+      "title": "Front Page",
+      "description": "A newspaper led by your current book",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/front-page-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "hi-fi-home",
+      "title": "Hi-Fi",
+      "description": "A 1970s receiver: your place on the tuning dial",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/hi-fi-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "mixtape-home",
+      "title": "Mixtape",
+      "description": "A cassette, wound to where you stopped reading",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/mixtape-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "star-atlas-home",
+      "title": "Star Atlas",
+      "description": "Recent books as a constellation on a star chart",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/star-atlas-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    },
+    {
+      "name": "transit-home",
+      "title": "Transit",
+      "description": "A metro map: your book is the line, the menu its stops",
+      "author": "mf348",
+      "version": "1.0.0",
+      "repository": "https://github.com/mf348/found-objects.crosspoint-plugin",
+      "base": "https://raw.githubusercontent.com/mf348/found-objects.crosspoint-plugin/v1.0.0/dist/transit-home/",
+      "files": [
+        "app.bin",
+        "manifest.json"
+      ]
+    }
+  ]
+}

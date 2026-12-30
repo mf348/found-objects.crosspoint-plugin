@@ -1,0 +1,13 @@
+{
+  "name": "blueprint-home",
+  "title": "Blueprint",
+  "description": "Your book as an engineering drawing",
+  "author": "mf348",
+  "version": "1.0.0",
+  "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
+  "home": true,
+  "files": [
+    "app.bin",
+    "manifest.json"
+  ]
+}

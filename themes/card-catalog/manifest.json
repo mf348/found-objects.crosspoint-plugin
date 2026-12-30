@@ -1,0 +1,13 @@
+{
+  "name": "card-catalog-home",
+  "title": "Card Catalog",
+  "description": "Your book on a library card, the menu as drawers",
+  "author": "mf348",
+  "version": "1.0.0",
+  "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
+  "home": true,
+  "files": [
+    "app.bin",
+    "manifest.json"
+  ]
+}

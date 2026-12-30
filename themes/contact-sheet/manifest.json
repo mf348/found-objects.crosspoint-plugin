@@ -1,0 +1,13 @@
+{
+  "name": "contact-sheet-home",
+  "title": "Contact Sheet",
+  "description": "Recent covers as frames on 35mm film",
+  "author": "mf348",
+  "version": "1.0.0",
+  "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
+  "home": true,
+  "files": [
+    "app.bin",
+    "manifest.json"
+  ]
+}

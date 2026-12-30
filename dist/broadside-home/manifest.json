@@ -1,0 +1,13 @@
+{
+  "name": "broadside-home",
+  "title": "Broadside",
+  "description": "A black poster with a large cover and large type",
+  "author": "mf348",
+  "version": "1.0.0",
+  "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
+  "home": true,
+  "files": [
+    "app.bin",
+    "manifest.json"
+  ]
+}

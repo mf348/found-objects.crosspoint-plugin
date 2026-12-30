@@ -1,0 +1,14 @@
+{
+  "name": "found-objects",
+  "title": "Found Objects",
+  "description": "Eleven home screens made from real things: a mixtape, a metro map, a boarding pass and more.",
+  "author": "mf348",
+  "version": "1.0.0",
+  "compatibility": {
+    "firmware_family": ["crosspoint"],
+    "plugin_api_min": 1,
+    "requires": ["catalog.bundle_install", "catalog.version_tracking"],
+    "advisory": "Needs a CrossPoint build with Settings > Display > Home Launcher, which is newer than 2.1.0."
+  },
+  "files": ["manifest.json", "device.json", "README.md", "DETAILS.md"]
+}

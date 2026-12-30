@@ -1,0 +1,13 @@
+{
+  "name": "hi-fi-home",
+  "title": "Hi-Fi",
+  "description": "A 1970s receiver: your place on the tuning dial",
+  "author": "mf348",
+  "version": "1.0.0",
+  "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
+  "home": true,
+  "files": [
+    "app.bin",
+    "manifest.json"
+  ]
+}
