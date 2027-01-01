@@ -8,7 +8,7 @@
 #define R (W - 10)
 #define T 42
 #define B (H - 10)
-#define PERF 302       // main perforation
+#define PERF (W - 172) // main perforation
 #define BAND 46
 #define PAD 16
 #define COVER_W 152

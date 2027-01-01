@@ -17,7 +17,7 @@
 #define CASE_H 56
 #define KEY_Y 578
 #define KEY_H 208
-#define KEY_STEP 92
+#define KEY_STEP ((W - 12) / MENU_N)
 
 // --- handwriting: capitals in marker. Titles it cannot write whole use the reader's font instead. ---
 typedef struct { const unsigned char *bits; const unsigned short *at; const unsigned char *w; int h, gap, space; } Hand;

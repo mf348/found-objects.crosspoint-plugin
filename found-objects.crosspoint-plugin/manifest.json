@@ -3,7 +3,7 @@
   "title": "Found Objects",
   "description": "Eleven home screens made from real things: a mixtape, a metro map, a boarding pass and more.",
   "author": "mf348",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "firmware_family": ["crosspoint"],
     "plugin_api_min": 1,

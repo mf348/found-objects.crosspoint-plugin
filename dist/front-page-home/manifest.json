@@ -3,7 +3,7 @@
   "title": "Front Page",
   "description": "A newspaper led by your current book",
   "author": "mf348",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
   "home": true,
   "files": [

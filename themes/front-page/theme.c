@@ -45,11 +45,7 @@ static void headline(void) {
 
 static void picture(int x) {
   const Book *b = &books[0];
-  if (!draw_cover(0, x, BODY_Y, COVER_W, THEME_COVER_H)) {
-    dsn_fill(x, BODY_Y, COVER_W, THEME_COVER_H, DSN_LIGHT_GRAY);
-    dsn_fill(x + 24, BODY_Y + 120, COVER_W - 48, 150, DSN_WHITE);
-    text(x + 34, BODY_Y + 120, COVER_W - 68, 150, b->title, DSN_FONT_BODY, DSN_ALIGN_CENTER, 4, DSN_TEXT_BOLD);
-  }
+  draw_cover_or_binding(0, x, BODY_Y, COVER_W, THEME_COVER_H);
   dsn_stroke(x, BODY_Y, COVER_W, THEME_COVER_H, DSN_BLACK, 1, 0, 0);
   int y = BODY_Y + THEME_COVER_H + 6;
   if (headLines == 3) {

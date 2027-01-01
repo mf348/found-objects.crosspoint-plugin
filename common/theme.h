@@ -21,7 +21,7 @@ typedef struct {
   int percent;  // 0..100, or -1 for a book not opened yet
 } Book;
 
-static int W, H;                  // drawable size (480x800 on the Picco)
+static int W, H;                  // drawable size, less the bezel: 474x788 on the Picco and X4, 522x780 on the X3
 static int LH_SMALL, LH_BODY, LH_TITLE;
 static Book books[THEME_BOOKS];
 static int bookCount;

@@ -17,21 +17,24 @@
 #define TB_Y 508         // title block
 #define NAME_H 128
 #define ROW_H ((FB - TB_Y - NAME_H) / 2)
-#define CX 78            // front view
+#define OX ((W - 474) / 2)  // drawn for the 474 px a Picco leaves apps; wider screens share out the rest
+#define CX (78 + OX)     // front view
 #define CY 98
 #define CW 204
-#define EX 336           // edge view
+#define EX (336 + OX)    // edge view
 #define EW 84
 
+// The menu cells, as drawn for a frame 414 px wide.
 static const short cellX[MENU_N] = {0, 230, 0, 110, 284};
 static const short cellW[MENU_N] = {230, 0, 110, 174, 0};  // 0: to the frame
 
 static int cell_y(int i) { return TB_Y + NAME_H + (i >= 2 ? ROW_H : 0); }
-static int cell_w(int i) { return cellW[i] ? cellW[i] : FW - cellX[i]; }
+static int cell_x(int i) { return cellX[i] * FW / 414; }
+static int cell_w(int i) { return (cellW[i] ? (cellX[i] + cellW[i]) * FW / 414 : FW) - cell_x(i); }
 
 static void layout(void) {
   if (bookCount) zone_book(0, SY, W, TB_Y + NAME_H - SY, 0);
-  for (int i = 0; i < MENU_N; i++) zone_dest(FX + cellX[i], cell_y(i), cell_w(i), ROW_H, menuDest[i]);
+  for (int i = 0; i < MENU_N; i++) zone_dest(FX + cell_x(i), cell_y(i), cell_w(i), ROW_H, menuDest[i]);
 }
 
 static void hline(int x, int y, int w) { dsn_fill(x, y, w, 1, DSN_WHITE); }
@@ -134,7 +137,7 @@ static void title_block(void) {
     text(tx, TB_Y, tw, NAME_H, "No open book", DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, DSN_TEXT_BOLD | inv);
   }
   for (int i = 0; i < MENU_N; i++) {
-    const int x = FX + cellX[i], y = cell_y(i), w = cell_w(i), f = sel == i + bookCount;
+    const int x = FX + cell_x(i), y = cell_y(i), w = cell_w(i), f = sel == i + bookCount;
     dsn_stroke(x, y, w, ROW_H, DSN_WHITE, 2, 0, 0);
     if (f) dsn_fill(x, y, w, ROW_H, DSN_WHITE);
     text(x + 14, y, w - 16, ROW_H, menuLabel[i], DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, f ? 0 : DSN_TEXT_INVERTED);

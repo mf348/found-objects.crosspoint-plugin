@@ -17,6 +17,8 @@ static const Place place[THEME_BOOKS] = {
 
 // The five margin diagrams: centre x, top y.
 static const short diagramX[MENU_N] = {100, 372, 82, 236, 390}, diagramY[MENU_N] = {62, 62, 656, 656, 656};
+#define OX ((W - 474) / 2)  // the tables are drawn for the 474 x 788 a Picco leaves apps: this keeps them centred
+#define OY (i > 1 && H < 788 ? -8 : 0)  // and this lifts the lower diagrams clear of the border on shorter ones
 static int first;  // the place of book 0: a short list sits mid-chart
 
 static void art(int x, int y, int n, const unsigned char *bits, int color) {
@@ -26,7 +28,7 @@ static void art(int x, int y, int n, const unsigned char *bits, int color) {
 static void layout(void) {
   first = bookCount == 1;
   for (int i = 0; i < bookCount; i++) zone_book(CX - 194, place[first + i].top, 388, place[first + i].h, i);
-  for (int i = 0; i < MENU_N; i++) zone_dest(diagramX[i] - 78, diagramY[i] - 14, 156, 134, menuDest[i]);
+  for (int i = 0; i < MENU_N; i++) zone_dest(OX + diagramX[i] - 78, diagramY[i] + OY - 14, 156, 134, menuDest[i]);
 }
 
 // One line of a label, on a patch cut out of the engraving.
@@ -34,7 +36,7 @@ static void label_line(const Place *p, int y, const char *s, int len, int font, 
   const int lh = dsn_line_height(font);
   int w = (int)(dsn_measure_text(s, len, font, bold) >> 16) + 2;
   if (w > p->w) w = p->w;
-  const int x = p->side > 0 ? p->x + LABEL_GAP : p->x - LABEL_GAP - w;
+  const int x = OX + (p->side > 0 ? p->x + LABEL_GAP : p->x - LABEL_GAP - w);
   dsn_fill(x - 5, y, w + 10, lh, on ? DSN_WHITE : DSN_BLACK);
   dsn_text_box(x, y, w, lh, s, len, font, p->side > 0 ? DSN_ALIGN_LEFT : DSN_ALIGN_RIGHT, 1, bold | (on ? 0 : DSN_TEXT_INVERTED));
 }
@@ -65,13 +67,13 @@ static void paint(void) {
   for (int i = 0; i < bookCount; i++) label(i);
   for (int i = 0; i + 1 < bookCount; i++) {
     const Place *a = &place[first + i], *b = a + 1;
-    dsn_line(a->x, a->y, b->x, b->y, 3, DSN_WHITE);
+    dsn_line(OX + a->x, a->y, OX + b->x, b->y, 3, DSN_WHITE);
   }
   for (int i = 0; i < bookCount; i++) {
     const Place *p = &place[first + i];
     const int n = starN[i], r = n / 2 + 4;
-    dsn_fill_round(p->x - r, p->y - r, 2 * r, 2 * r, DSN_BLACK, r, DSN_CORNERS_ALL);
-    art(p->x - n / 2, p->y - n / 2, n, starBits[i], DSN_WHITE);
+    dsn_fill_round(OX + p->x - r, p->y - r, 2 * r, 2 * r, DSN_BLACK, r, DSN_CORNERS_ALL);
+    art(OX + p->x - n / 2, p->y - n / 2, n, starBits[i], DSN_WHITE);
   }
   if (!bookCount) {
     const int w = text_width("No recent books", DSN_FONT_BODY, DSN_TEXT_BOLD) + 24;
@@ -80,10 +82,10 @@ static void paint(void) {
   }
 
   for (int i = 0; i < MENU_N; i++) {
-    const int on = sel == i + bookCount, y = diagramY[i] + DIAGRAM_N + 6;
+    const int on = sel == i + bookCount, y = diagramY[i] + OY + DIAGRAM_N + 6;
     const int w = text_width(menuLabel[i], DSN_FONT_BODY, DSN_TEXT_BOLD) + 16;
-    art(diagramX[i] - DIAGRAM_N / 2, diagramY[i], DIAGRAM_N, diagramBits[i], DSN_WHITE);
-    if (on) dsn_fill(diagramX[i] - w / 2, y - 2, w, LH_BODY + 4, DSN_WHITE);
-    text(diagramX[i] - w / 2, y, w, LH_BODY, menuLabel[i], DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD | (on ? 0 : DSN_TEXT_INVERTED));
+    art(OX + diagramX[i] - DIAGRAM_N / 2, diagramY[i] + OY, DIAGRAM_N, diagramBits[i], DSN_WHITE);
+    if (on) dsn_fill(OX + diagramX[i] - w / 2, y - 2, w, LH_BODY + 4, DSN_WHITE);
+    text(OX + diagramX[i] - w / 2, y, w, LH_BODY, menuLabel[i], DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD | (on ? 0 : DSN_TEXT_INVERTED));
   }
 }

@@ -6,7 +6,7 @@
 
 #define TOP_Y 216    // line 1, horizontal part
 #define X0 46        // its first station, and the menu branch
-#define X1 444       // line 1, vertical part
+#define X1 (W - 30)  // line 1, vertical part
 #define BEND 56      // size of a 45 degree bend
 #define ROW 64       // one line of another book
 #define LAST_Y 760   // the lowest line
@@ -62,7 +62,7 @@ static void bullet(int x, int y, int n, int on) {
 }
 
 static void river(void) {
-  const int y = firstY + step * 5 / 2, x = 236;
+  const int y = firstY + step * 5 / 2, x = W / 2 - 1;
   const int up = 70;
   leg(-20, y, x, y, 13, DSN_LIGHT_GRAY);
   leg(x, y, x + up, y - up, 13, DSN_LIGHT_GRAY);

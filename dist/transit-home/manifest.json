@@ -3,7 +3,7 @@
   "title": "Transit",
   "description": "A metro map: your book is the line, the menu its stops",
   "author": "mf348",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "website": "https://github.com/mf348/found-objects.crosspoint-plugin",
   "home": true,
   "files": [

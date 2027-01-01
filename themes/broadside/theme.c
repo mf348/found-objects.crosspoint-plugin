@@ -7,7 +7,7 @@
 #define M 20
 #define SLAB_Y 46
 #define SLAB_H 372
-#define COVER_W 180
+#define COVER_W (180 + (W - 474) / 2)
 #define ROW_Y 426
 #define ROW_H 70
 
